@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeGenAI - AI Coding Studio</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <header class="navbar">
+        <div class="brand">
+            <span class="logo">C</span>
+            <div>
+                <h2>CodeGen<span>AI</span></h2>
+                <small>AI CODING STUDIO</small>
+            </div>
+        </div>
+        <div class="online">
+            <span class="dot"></span> Gemini Connected
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="tag">✦ YOUR AI DEVELOPMENT PARTNER</div>
+            <h1>Build anything with <span>AI.</span></h1>
+            <p>Describe your idea. Generate clean code. Bring your projects to life.</p>
+        </section>
+
+        <section class="workspace">
+
+            <div class="section-heading">
+                <h2>What do you want to build?</h2>
+                <span class="powered">POWERED BY GEMINI</span>
+            </div>
+
+            <label for="prompt">Describe your project</label>
+
+            <textarea id="prompt"
+                placeholder="Example: Create a student management system with login, registration and dashboard..."
+                rows="6"></textarea>
+
+            <div class="examples">
+                <span>Try an idea:</span>
+                <button onclick="fillPrompt('Create a Python calculator using functions')">Calculator</button>
+                <button onclick="fillPrompt('Create a student management system')">Student System</button>
+                <button onclick="fillPrompt('Create a banking management system')">Banking App</button>
+            </div>
+
+            <div class="settings">
+                <div class="setting">
+                    <label for="language">Programming Language</label>
+                    <select id="language">
+                        <option>Python</option>
+                        <option>Java</option>
+                        <option>C</option>
+                        <option>C++</option>
+                    </select>
+                </div>
+
+                <div class="setting">
+                    <label>AI Engine</label>
+                    <div class="engine">✦ Gemini AI</div>
+                </div>
+            </div>
+
+            <button class="generate-btn" id="generateBtn" onclick="generateCode()">
+                ✦ Generate Code
+            </button>
+
+            <div class="output-section">
+                <div class="output-heading">
+                    <div>
+                        <h3>Generated Code</h3>
+                        <small id="status">Your generated code will appear here</small>
+                    </div>
+
+                    <div class="actions">
+                        <button onclick="copyCode()" id="copyBtn" disabled>Copy</button>
+                        <button onclick="downloadCode()" id="downloadBtn" disabled>Download</button>
+                        <button onclick="clearWorkspace()">Clear</button>
+                    </div>
+                </div>
+
+                <pre id="output"><code>Your AI-generated code will appear here...</code></pre>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>CodeGenAI © 2026 | Built with Python, Flask & Gemini AI</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
+
